@@ -1,0 +1,7 @@
+POST http://localhost:8080/jobs
+Content-Type: application/json
+
+{
+  "jobType": "EMAIL",
+  "payload": "Send Welcome Email"
+}
